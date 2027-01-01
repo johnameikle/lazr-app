@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "apkUrl": "https://github.com/johnameikle/lazr-app/releases/download/untagged-4d424919e79f23cd1013/lazr-0.1.1.apk",
-  "sha256": "c7dcb579344ab15a96b5bc28b75f2b0bdd98c9f0fa3713bea0e70146bf3824a6",
-  "versionName": "0.1.1"
+  "apkUrl": "https://github.com/johnameikle/lazr-app/releases/download/v0.1.1/lazr-0.1.1.apk",
+  "sha256": "93e6b4f823ce0eed05b13cacb4575354e2988850fc39a5d62613f59edc526cd6",
+  "versionName": "0.1.1",
+  "versionCode": 2
 }
